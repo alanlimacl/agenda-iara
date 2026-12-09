@@ -1,0 +1,28 @@
+{
+  "id": "./index.html",
+  "name": "Agenda · Studio Iara Barreto",
+  "short_name": "Agenda IB",
+  "description": "Aplicativo de agendamento rápido e offline para salão de beleza com banco de dados local e backup mensal",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
+  "lang": "pt-BR",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
