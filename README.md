@@ -1,4 +1,4 @@
-# Agenda · Studio Iara Barreto
+# Agenda · Studio Iara
 
 Um sistema web/aplicativo (PWA) minimalista e direto ao ponto para agendamento de clientes em salão de beleza, focado em **agilidade máxima** no dia a dia.
 
